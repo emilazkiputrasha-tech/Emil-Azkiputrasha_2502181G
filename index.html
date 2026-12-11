@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fluxwash · Wash &amp; Dry Tower · Concept for Hegen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="module">import 'https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js';customElements.get('model-viewer').meshoptDecoderLocation='https://cdn.jsdelivr.net/npm/meshoptimizer@0.22.0/meshopt_decoder.js';</script>
+</head>
+<body>
+<main class="stage ready" id="stage">
+    <div class="glow"></div>
+    <model-viewer id="mv" src="Fluxwash.glb" poster="poster.webp" alt="Fluxwash wash and dry tower, a concept for Hegen"
+      tone-mapping="neutral" exposure="1.05" shadow-intensity="1.1" shadow-softness=".9" environment-image="neutral"
+      camera-orbit="25deg 68deg 122%" camera-controls interaction-prompt="none" disable-zoom disable-pan
+      min-camera-orbit="auto 2deg 80%" max-camera-orbit="auto 100deg 400%" interpolation-decay="120" loading="eager">
+      <button class="hot left" slot="hotspot-1" data-position="-1.2451m 3.9731m 0.6030m" data-normal="0.0389m 0.0000m 0.9992m" data-anim="lift dryer" aria-label="Dry module"><span class="tip"><b>Dry module</b><span>Warm-air dryer that lifts straight off the tower. Its status screen sits in the band.</span><small>TAP TO PLAY</small></span></button>
+      <button class="hot left" slot="hotspot-2" data-position="-1.1628m 4.1785m 0.3486m" data-normal="0.0000m 1.0000m -0.0000m" data-anim="handle" aria-label="Fold-out handle"><span class="tip"><b>Fold-out handle</b><span>Flips up from the lid to carry the whole tower.</span><small>TAP TO PLAY</small></span></button>
+      <button class="hot left" slot="hotspot-3" data-position="-1.0901m 2.9232m 0.4949m" data-normal="0.3775m 0.1779m 0.9088m" data-anim="pack for travel" aria-label="Fold-flat body"><span class="tip"><b>Fold-flat body</b><span>The faceted body folds down into a capped puck for travel.</span><small>TAP TO PLAY</small></span></button>
+      <button class="hot left" slot="hotspot-4" data-position="-1.2686m 1.4455m 0.6024m" data-normal="0.0195m 0.0000m 0.9998m" data-anim="wash & spin" aria-label="Spin-wash base"><span class="tip"><b>Spin-wash base</b><span>Drops out and spins to swirl bottle parts clean.</span><small>TAP TO PLAY</small></span></button>
+      <button class="hot " slot="hotspot-5" data-position="0.2361m 1.6109m 0.0605m" data-normal="0.0000m 1.0000m -0.0000m" data-anim="pack for travel" aria-label="Travel caps"><span class="tip"><b>Travel caps</b><span>Two caps seal the folded body so it packs flat.</span><small>TAP TO PLAY</small></span></button>
+    </model-viewer>
+
+    <header class="chrome tl">
+      <div class="eyebrow">HEGEN CONCEPT · WASH &amp; DRY TOWER</div>
+      <h1 class="title">Fluxwash</h1>
+      <div class="price"><strong>S$189</strong><span>EST. · CONCEPT PRICING</span></div>
+      <p class="note">Student design concept · not an official Hegen product</p>
+      <p class="hint">Drag to orbit · tap a dot to see it move</p>
+    </header>
+
+
+    <div class="chrome tr">
+      <div class="lab">FINISH <em id="finishName">Champagne / Onyx</em></div>
+      <div class="sw" id="accents" aria-label="Accent colour"></div>
+      <div class="sw base" id="bases" aria-label="Body colour"></div>
+    </div>
+
+    <div class="chrome bl">
+      <div class="group"><div class="lab">HOTSPOTS</div>
+        <div class="pills"><button class="pill on" data-hot="1">Show</button><button class="pill" data-hot="0">Hide</button></div></div>
+      <div class="group"><div class="lab">VIEW</div>
+        <div class="pills" id="views">
+          <button class="pill on" data-view="angled">Angled</button><button class="pill" data-view="front">Front</button>
+          <button class="pill" data-view="side">Side</button><button class="pill" data-view="top">Top</button></div></div>
+    </div>
+
+    <div class="chrome br">
+      <div class="lab" style="justify-content:flex-end">ANIMATIONS</div>
+      <div class="pills" id="anims">
+        <button class="pill" data-anim="lift dryer">Lift dryer</button>
+        <button class="pill" data-anim="wash &amp; spin">Wash &amp; spin</button>
+        <button class="pill" data-anim="handle">Handle</button>
+        <button class="pill" data-anim="pack for travel">Pack for travel</button>
+        <button class="pill" data-anim="__all">Play all</button>
+        <button class="pill reset" data-anim="__reset">Reset</button>
+      </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
